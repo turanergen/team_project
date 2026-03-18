@@ -5,3 +5,9 @@ Version: 1.0
 
 ## Development Notes
 This branch is used for integrating features before release.
+
+## Login Feature
+Implemented user authentication system.
+- Username and password validation
+- Session management
+- Logout functionality
