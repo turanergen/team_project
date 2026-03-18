@@ -11,3 +11,8 @@ Implemented user authentication system.
 - Username and password validation
 - Session management
 - Logout functionality
+
+## Login Security
+- Password hashing enabled
+- Brute force protection added
+- Secure session tokens
