@@ -1,0 +1,4 @@
+# Team Project App
+
+This is the main application file.
+Version: 1.0
